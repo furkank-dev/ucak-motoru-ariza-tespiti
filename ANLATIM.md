@@ -1,4 +1,4 @@
-# Proje Anlatımı: Uçak Motoru Arıza Tespiti
+# Proje Anlatımı: Uçak Motoru Arıza Tespitii
 
 Sunumda ve sözlüde işimize yarasın diye hazırladık. Ayrıntılar `YAPILANLAR.md` dosyasında.
 
